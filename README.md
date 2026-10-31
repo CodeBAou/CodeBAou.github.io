@@ -30,7 +30,7 @@ Para que funciones es necesario configurar este fichero .github/workflows/nextjs
 
 
 ## Proyecto
-/inicio $\color{green}{\text{IMPLEMENTADO}}$, /diseño-web $\color{green}{\text{IMPLEMENTADO}}$, /diseño-web-wordpress-ourense $\color{green}{\text{IMPLEMENTADO}}$,  /Desarrollo $\color{red}{\text{NO IMPLEMENTADO}}$, /Seo $\color{red}{\text{NO IMPLEMENTADO}}$, /Presencia-basica $\color{red}{\text{NO IMPLEMENTADO}}$, /apps $\color{red}{\text{NO IMPLEMENTADO}}$, /mantenimiento-web $\color{GREEN}{\text{IMPLEMENTADO}}$
+/inicio $\color{green}{\text{IMPLEMENTADO}}$, /diseño-web-ourense $\color{green}{\text{IMPLEMENTADO}}$, /desarrollo-web-wordpress-ourense $\color{green}{\text{IMPLEMENTADO}}$,  /Desarrollo $\color{red}{\text{NO IMPLEMENTADO}}$, /Seo $\color{red}{\text{NO IMPLEMENTADO}}$, /Presencia-basica $\color{red}{\text{NO IMPLEMENTADO}}$, /apps $\color{red}{\text{NO IMPLEMENTADO}}$, /mantenimiento-web $\color{green}{\text{IMPLEMENTADO}}$
 
 /desarrollo  > /Desarrollo web wordpress $\color{red}{\text{NO IMPLEMENTADO}}$
 /desarrollo > /Desarrollo a media $\color{red}{\text{NO IMPLEMENTADO}}$
@@ -46,7 +46,11 @@ Los datos para el contenido del sitio se almacenan como json en la carpeta ./dat
     - Se almacenan los servicios que se listarán en la página de inicio.
 
 
+### Problema la generacion de paginas estaticas de la api de blogger no actualiza
+Al hacer rebuild las páginas estaticas no mostraban el contenido actualizado, era por una instruccion de nextjs.yml donde el fichero le
+indicaba a github que active cache de restauracion de paginas si ya estan creadas, en la imagen se ve el trozo de codigo que se debe quitar:
 
+![codigo que se elimina del .yml](./public/doc/restore-cache-nextjs_yml.webp);
 
 
 
