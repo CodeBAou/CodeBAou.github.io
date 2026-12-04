@@ -26,6 +26,7 @@ section.maxheight > h4{
     text-align:left;
     padding-left:5vw;
     padding-right:5vw;
+    margin-bottom:1vh;
 }
 
 section.maxheight > .row_muestras{
@@ -35,7 +36,7 @@ section.maxheight > .row_muestras{
     height:500px;
     min-height:0px;
     width:100vw;
-    padding-top:10vh;
+    padding-top:0;
     padding-bottom:10vh;
 }
 
@@ -52,15 +53,31 @@ section.maxheight > .row_muestras{
 
 @media(max-width:769px){
     
-    .row_muestras{
+    section.maxheight{
+        min-height:100vh;
+    }
+
+    section.maxheight > .row_muestras{
         width:100vw;
         height:auto;
         flex-wrap: wrap;
-        column-gap: 5vw;
-        row-gap: 5vh;
+        row-gap:0;
+        padding-top:0px;
     }
 
-    .row_muestras article{
-        width:40vw;
+    section.maxheight > .row_muestras article{
+        width:50vw;
+        margin-left:0;
+        margin-right:0;
+    }
+
+    section.maxheight > .row_muestras article > a{
+        width:100%;
+        margin:0;
+    }
+
+    section.maxheight > .row_muestras article > a > img{
+        width:100%;
+        margin:0%;
     }
 }

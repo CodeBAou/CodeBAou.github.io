@@ -40,6 +40,7 @@
     width:100%;
     max-width:100%;
     justify-items: center;
+    justify-content: center;
     background-color: rgba(0,0,0,0.7);
     padding:4em;
     padding-left:30%;
@@ -379,7 +380,6 @@ section.proceso > div{
 }
 
 section.proceso > div > figure{
-    
     max-width:580px;
 }
 
@@ -741,6 +741,8 @@ section.maxheight{
         padding:0;
         padding-top:5vh;
         padding-bottom:5vh;
+        min-height:100vh;
+        justify-content:start;
     }
 
     .diseñoweb-content > .portada-diseño-web{

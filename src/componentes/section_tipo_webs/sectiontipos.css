@@ -109,6 +109,8 @@ div.sectiontipos > div:nth-child(2) > div > p{
     div.sectiontipos{
         flex-direction:column;
         width:100vw;
+        height:100vh;
+        min-height:100vh;
     }
 
     div.sectiontipos > div:nth-child(1){
@@ -130,6 +132,8 @@ div.sectiontipos > div:nth-child(2) > div > p{
     }
 
     div.sectiontipos > div:nth-child(2) > div > p{
+        display:flex;
+        height:auto;
         font-size:var(--font-sizes-title-p-small);
         text-align:center;
     }

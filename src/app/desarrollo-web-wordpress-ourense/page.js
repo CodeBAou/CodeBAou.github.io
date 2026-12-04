@@ -29,7 +29,7 @@ export default function Page(){
                 imageSrcTablet="/image/diseño-web/Cabecera_wordpress_1200.webp" 
                 imageSrcMobile="/image/diseño-web/Cabecera_wordpress_765.webp" 
                 alt="Captura del escritorio de WordPress desplegado en local dwba."
-                title="Desarrollo y maquetación web en WordPress."
+                title="Desarrollamos páginas web con WordPress."
                 subtitle="Convertimos un diseño web en una pagina web real y autogestionable con WordPress."
                 tagseo="Desarrollo web wordpress"
             />
