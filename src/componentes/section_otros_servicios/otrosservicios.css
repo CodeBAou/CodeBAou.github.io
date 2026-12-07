@@ -53,10 +53,18 @@ div.otrosServiciosContent > article > a:hover{
 }
 
 @media(max-width:769px){
+
+    div.otrosServiciosContent{
+        align-items:center;
+        width:100vw;
+    }
     
     div.otrosServiciosContent > article{
-        margin-bottom:5vh;
+        margin-bottom:0vh;
+        margin-left:0vw;
         align-items:center;
+        width:100%;
+        height:50vh;
     }
 
     div.otrosServiciosContent > article > h2{ 

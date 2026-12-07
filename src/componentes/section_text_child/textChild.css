@@ -79,6 +79,7 @@
     .textChildren{
         min-height:auto;
         flex-direction:column;
+        justify-content: flex-start;
     }
 
     .textChildren p{
