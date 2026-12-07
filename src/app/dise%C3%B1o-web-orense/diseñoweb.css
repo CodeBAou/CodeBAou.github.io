@@ -1,3 +1,4 @@
+
 .diseñoweb-page{
     min-width:100vw;
     max-width:100vw;
@@ -6,6 +7,7 @@
     align-items: center;
     justify-content:center;
     max-width:1920px;
+
 }
 
 .diseñoweb-page h1.titlepage{
@@ -42,9 +44,6 @@
     justify-items: center;
     justify-content: center;
     background-color: rgba(0,0,0,0.7);
-    padding:4em;
-    padding-left:30%;
-    padding-right:30%;
     flex-wrap: wrap;
 }
 
@@ -653,7 +652,6 @@ section.maxheight{
         width:60%;
     }
 
-
     section.proceso > div > div > p{
         padding-top:20px;
     }
@@ -721,12 +719,27 @@ section.maxheight{
 
 @media(max-width:765px){
 
-    .diseñoweb-page{
+    div.diseñoweb-page{
+        display:block;
         padding:0;
         max-width:100vw;
-        column-gap: 10vh;
+        column-gap: 0vh;
+        display:flex;
+        justify-content:start;
+        overflow:scroll;
+        overflow-x: clip; /* o hidden */
+        height:100vh;
+        scroll-snap-type: y mandatory;
     }
 
+     div.diseñoweb-page > *{
+        max-height: 100vh;
+        min-height:100vh;
+        height:100vh;
+        margin:0;
+        padding:0;
+     }
+      
     .diseñoweb-page h1{
         font-size: 3rem;
         padding-left:2vw;
@@ -738,11 +751,13 @@ section.maxheight{
     }
 
     .diseñoweb-page > section {
-        padding:0;
-        padding-top:5vh;
-        padding-bottom:5vh;
-        min-height:100vh;
-        justify-content:start;
+        height:90vh;
+        margin:0;
+        text-align: center;
+        scroll-snap-align: center;
+        display:flex;
+        overflow-x: clip; /* o hidden */
+        justify-content: start;
     }
 
     .diseñoweb-content > .portada-diseño-web{
@@ -1040,4 +1055,9 @@ section.maxheight{
         justify-content:left;
         padding-left:10%;
     }
+
+    .y.mandatory-scroll-snapping {
+        scroll-snap-type: y mandatory;
+    }
+
 }

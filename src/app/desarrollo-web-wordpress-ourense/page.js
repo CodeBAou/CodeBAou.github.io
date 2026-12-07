@@ -25,14 +25,15 @@ export default function Page(){
         <div className="diseñowebwordpress-page">
 
             <HeaderPageUnica
-                imageSrc="/image/diseño-web/Cabecera_wordpress.webp" 
-                imageSrcTablet="/image/diseño-web/Cabecera_wordpress_1200.webp" 
-                imageSrcMobile="/image/diseño-web/Cabecera_wordpress_765.webp" 
-                alt="Captura del escritorio de WordPress desplegado en local dwba."
-                title="Desarrollamos páginas web con WordPress."
-                subtitle="Convertimos un diseño web en una pagina web real y autogestionable con WordPress."
-                tagseo="Desarrollo web wordpress"
-            />
+                    imageSrc="/image/diseño-web/Cabecera_wordpress.webp" 
+                    imageSrcTablet="/image/diseño-web/Cabecera_wordpress_1200.webp" 
+                    imageSrcMobile="/image/diseño-web/Cabecera_wordpress_765.webp" 
+                    alt="Captura del escritorio de WordPress desplegado en local dwba."
+                    title="Desarrollamos páginas web con WordPress."
+                    subtitle="Convertimos un diseño web en una pagina web real y autogestionable con WordPress."
+                    tagseo="Desarrollo web wordpress"
+                />
+
             <section className="maxheight">
 
                 <TextChild
@@ -138,7 +139,10 @@ export default function Page(){
                     }}/>
                 </TextChild>
 
-                  <TextChild
+            </section>
+
+            <section className='maxheight'>
+                 <TextChild
                     title="Reserva para hostelería"
                     parrafo="Permite que tus clientes reserven una mesa disponible para una fecha concreta."
                 >
