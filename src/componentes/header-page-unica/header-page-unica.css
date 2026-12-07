@@ -2,12 +2,12 @@
 section.header-page-unica-content{
    display:flex;
    flex-direction:column;
+   position:relative;
    background-color: black;
    justify-content: center;
    align-items:center;
    width: 100%;
-   padding-top:5vh;
-   padding-bottom:5vh;
+   padding:0;
 }
 
 section.header-page-unica-content > .image-header-page-unica{

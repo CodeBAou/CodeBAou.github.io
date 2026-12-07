@@ -25,14 +25,15 @@ export default function Page(){
         <div className="diseñowebwordpress-page">
 
             <HeaderPageUnica
-                imageSrc="/image/diseño-web/Cabecera_wordpress.webp" 
-                imageSrcTablet="/image/diseño-web/Cabecera_wordpress_1200.webp" 
-                imageSrcMobile="/image/diseño-web/Cabecera_wordpress_765.webp" 
-                alt="Captura del escritorio de WordPress desplegado en local dwba."
-                title="Desarrollo y maquetación web en WordPress."
-                subtitle="Convertimos un diseño web en una pagina web real y autogestionable con WordPress."
-                tagseo="Desarrollo web wordpress"
-            />
+                    imageSrc="/image/diseño-web/Cabecera_wordpress.webp" 
+                    imageSrcTablet="/image/diseño-web/Cabecera_wordpress_1200.webp" 
+                    imageSrcMobile="/image/diseño-web/Cabecera_wordpress_765.webp" 
+                    alt="Captura del escritorio de WordPress desplegado en local dwba."
+                    title="Desarrollamos páginas web con WordPress."
+                    subtitle="Convertimos un diseño web en una pagina web real y autogestionable con WordPress."
+                    tagseo="Desarrollo web wordpress"
+                />
+
             <section className="maxheight">
 
                 <TextChild
@@ -41,14 +42,13 @@ export default function Page(){
                 >
                     <Cubot items={["Diseño","Contenido","Bloques", "Plugins"]}/>
                 </TextChild>
+            </section>
 
-                <h4 id="algunos-diseños-wordpress">Algunos diseños wordpress...</h4>
-                <div className="row_muestras">
+            <section className="maxheight muestras">
                     <MuestraVerticalDwba  alt="Diseño web en wordpress para una tienda online" link="https://charcuteriauria.es/" src="/image/portafolio/miniatura_web_uriahnos.webp" Width="200px"/>
                     <MuestraVerticalDwba  alt="Diseño web en wordpress para una web corporativa de arquitectos" link="https://habitarqestudio.com/" src="/image/portafolio/miniatura_web_habitarq.webp" Width="200px"/>
                     <MuestraVerticalDwba  alt="Diseño web en wordpress para venta de entradas online" link="https://entradaselite.com/" src="/image/portafolio/miniatura_web_entradasElite.webp" Width="200px"/>
                     <MuestraVerticalDwba  alt="Diseño web en wordpress para una agencia de modelos" link="#algunos-diseños-wordpress" src="/image/portafolio/miniatura_web_maite_de_leon.webp" Width="200px"/>
-                </div>
             </section>
 
             <section className="maxheight">
@@ -98,7 +98,7 @@ export default function Page(){
             <section className="maxheight">
                  <TextChild
                     title="Tienda Online para eventos"
-                    parrafo="Diseñamos tu web para gestionar eventos y sus entradas incluyendo 'check-in', validación de QR desde una app móvil."
+                    parrafo="Gestión de entradas QR para eventos y venta online."
                 >
                     <Image data={{
                         mobile : {
@@ -120,7 +120,7 @@ export default function Page(){
             <section className="maxheight">
                  <TextChild
                     title="Reserva Hotelera o Casa Rural"
-                    parrafo="Permite que tus clientes reserven una habitación y días desde tu página web."
+                    parrafo="Permite que tus clientes reserven una habitación desde tu página web."
                 >
                     <Image data={{
                         mobile : {
@@ -138,7 +138,10 @@ export default function Page(){
                     }}/>
                 </TextChild>
 
-                  <TextChild
+            </section>
+
+            <section className='maxheight'>
+                 <TextChild
                     title="Reserva para hostelería"
                     parrafo="Permite que tus clientes reserven una mesa disponible para una fecha concreta."
                 >

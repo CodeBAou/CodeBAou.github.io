@@ -95,7 +95,7 @@ div.responsive > div h4{
 
     div.responsive > div.escritorio{
         width:100vw;
-        height:40vh;
+        height:30vh;
         justify-content:space-between;
         margin-bottom:1em;
     }

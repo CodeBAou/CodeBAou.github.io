@@ -15,7 +15,7 @@
     0 0 20px rgba(24, 24, 24, 0.4),
     0 0 100px rgba(207, 194, 207,0.4);
     transition: transform 1.2s ease;
-    marign:0;
+    margin:0;
 }
 
 .portafolioLinkweb img:hover{
@@ -29,8 +29,15 @@
 
 
 @media(max-width:768px){
-    .portafolioLinkweb{
-        width:40vw;
+    div.row_muestras{
+        display:flex;
+        width:100vw;
+        min-height:50vh;
+        flex-wrap: wrap;
+    }
+
+    div.row_muestras > article.portafolioLinkweb{
+        width:10vw;
     }
 
     .portafolioLinkweb > a{
@@ -40,5 +47,9 @@
     .portafolioLinkweb >  h3{
         margin-bottom:2rem;
         margin-top:0rem;
+    }
+
+    .portafolioLinkweb img{
+
     }
 }

@@ -29,6 +29,9 @@ export default function Page(){
 
             <section className="maxheight">
                 <SectionTipos/>
+            </section>
+            
+            <section className="maxheight">
                 <Carrupser_miniaturas_muestras_diseño_web/>
             </section>
 

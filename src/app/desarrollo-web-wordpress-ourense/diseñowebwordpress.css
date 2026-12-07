@@ -14,7 +14,9 @@ section.maxheight{
     justify-content: center;
     align-content:center;
     padding:none;
-    min-height:100vh;
+    min-height:auto;
+    height:auto;
+    width:auto;
     background-color: rgba(0, 0, 0, 0.7);
     width:100%;
     padding-top:5vh;
@@ -26,23 +28,32 @@ section.maxheight > h4{
     text-align:left;
     padding-left:5vw;
     padding-right:5vw;
+    margin-bottom:1vh;
 }
 
-section.maxheight > .row_muestras{
-    display:flex;
-    flex-direction:row;
-    justify-content: center;
-    height:500px;
-    min-height:0px;
-    width:100vw;
-    padding-top:10vh;
-    padding-bottom:10vh;
-}
+  section.muestras{
+        width:100vw;
+        height:100vh;
+        display:flex;
+        flex-wrap: wrap;
+        flex-direction:row;
+        justify-content: center;
+        row-gap:2vw;
+        column-gap: 2vh;
+    }
 
-.row_muestras > article{
-    margin-left:1vw;
-    margin-right:2vw;
-}
+
+     section.muestras article{
+        width:auto;
+     }
+   
+     section.muestras article > a{
+        width:100%;
+     }
+
+     section.muestras article > a > img{
+        width:100%;
+     }
 
 @media(max-width:1200px){
     section.maxheight{
@@ -52,15 +63,54 @@ section.maxheight > .row_muestras{
 
 @media(max-width:769px){
     
-    .row_muestras{
-        width:100vw;
-        height:auto;
-        flex-wrap: wrap;
-        column-gap: 5vw;
-        row-gap: 5vh;
+    .diseñowebwordpress-page{
+        display:flex;
+        height:100vh;
+        overflow:scroll;
+        justify-content:start;
+        overflow:scroll;
+        overflow-x: clip; /* o hidden */
+        height:100vh;
+        scroll-snap-type: y mandatory;
     }
 
-    .row_muestras article{
-        width:40vw;
+    .diseñowebwordpress-page > section{
+        margin:0;
+        padding:0;
+        height:100vh;
+        min-height:100vh;
+        scroll-snap-align: center;
+        display:flex;
+        overflow-x: clip; /* o hidden */
+        justify-content: start;
     }
+
+    section.maxheight{
+        min-height:100vh;
+    }
+
+    section.muestras{
+        width:100vh;
+        height:100vh;
+        display:flex;
+        flex-wrap: wrap;
+        flex-direction:row;
+        justify-content: center;
+        row-gap:2vw;
+        column-gap: 2vh;
+    }
+
+
+     section.muestras article{
+        width:40vw;
+     }
+   
+     section.muestras article > a{
+        width:100%;
+     }
+
+     section.muestras article > a > img{
+        width:100%;
+     }
+
 }
