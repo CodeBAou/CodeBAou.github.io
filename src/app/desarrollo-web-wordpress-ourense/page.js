@@ -98,7 +98,7 @@ export default function Page(){
             <section className="maxheight">
                  <TextChild
                     title="Tienda Online para eventos"
-                    parrafo="Diseñamos tu web para gestionar eventos y sus entradas incluyendo 'check-in', validación de QR desde una app móvil."
+                    parrafo="Gestión de entradas QR para eventos y venta online."
                 >
                     <Image data={{
                         mobile : {
@@ -120,7 +120,7 @@ export default function Page(){
             <section className="maxheight">
                  <TextChild
                     title="Reserva Hotelera o Casa Rural"
-                    parrafo="Permite que tus clientes reserven una habitación y días desde tu página web."
+                    parrafo="Permite que tus clientes reserven una habitación desde tu página web."
                 >
                     <Image data={{
                         mobile : {
